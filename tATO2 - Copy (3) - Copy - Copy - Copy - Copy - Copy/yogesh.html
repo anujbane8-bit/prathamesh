@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="mr-IN"> <!-- Language set to Marathi/India for local SEO -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Extreme Hyper-Local SEO Meta Tags for Global Speed & Multi-Location Ranking -->
+    <title>PRATHAMESH | Best Realistic Tattoo Artist in Mumbai, Thane &amp; Suburbs</title>
+    <meta name="description" content="Looking for the top realism tattoo artist in Mumbai, Bhandup, Mulund, Thane, Kalyan, Vasai-Virar, or Mira Road? Book premium luxury custom ink portraits with Prathamesh.">
+    <meta name="keywords" content="Best Tattoo Artist Mumbai, Realism Tattoo Bhandup, Custom Ink Thane, Portrait Tattoo Mulund, Tattoo Studio Kalyan, Luxury Tattoo Vasai Virar, Mira Road Tattooist, Khsljevd, Full Stack Developer Mumbai">
+    <meta name="author" content="Anuj Bane">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="PRATHAMESH | Minimal Luxury Portfolio">
+    <meta property="og:description" content="Premium realism and 3D custom ink tattoos across Mumbai, Thane, Bhandup, Mulund, Kalyan, Vasai, and Virar.">
+    <meta property="og:image" content="pr.jpg">
+    <meta property="og:url" content="https://yourwebsite.com">
+
+    <!-- Preconnect to external networks to achieve 1000% extreme speed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Cinzel:wght@400;700&family=Inter:wght@200;400;600&family=Montserrat:wght@300;500;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    
+    <style>
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --gold: #c5a059;
+            --dark-bg: #111; 
+            --light-text: #fff;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; scroll-behavior: smooth; margin: 0; }
+        .gold-glow:hover { box-shadow: 0 0 15px rgba(212, 175, 55, 0.4); border-color: #D4AF37; }
+        .royal-border { border-bottom: 1px solid rgba(0, 0, 0, 0.05); }
+        #side-menu { transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .menu-open { transform: translateX(0) !important; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+        .float-text { animation: float 3s ease-in-out infinite; }
+
+        /* Hero Split Styling */
+        .hero-split {
+            height: 60vh; 
+            display: flex;
+            flex-direction: row; 
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .hero-left { 
+            background: var(--white); 
+            width: 50%; 
+            display: flex; 
+            align-items: center; 
+            justify-content: flex-end; 
+            padding-right: 12%; 
+        }
+        
+        .hero-right { 
+            background: var(--black); 
+            width: 50%; 
+            display: flex; 
+            align-items: center; 
+            padding-left: 5%; 
+            position: relative; 
+        }
+
+        .royal-font { font-family: 'Cinzel', serif; letter-spacing: 0.2em; }
+        .text-3d { text-shadow: 2px 2px 0px rgba(197, 160, 89, 0.1), 4px 4px 10px rgba(0, 0, 0, 0.1); }
+
+        /* Photo Frame 3D Mechanics */
+        .portrait-frame {
+            position: absolute;
+            left: -125px;
+            width: 250px;
+            height: 320px; 
+            background: #111;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            z-index: 10;
+            box-shadow: 20px 20px 50px rgba(0,0,0,0.4);
+            border: 1px solid rgba(197, 160, 89, 0.2);
+        }
+
+        .portrait-frame img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            filter: grayscale(1) contrast(1.1);
+            transition: 0.5s ease;
+            image-rendering: -webkit-optimize-contrast; /* Bright and sharp portrait */
+        }
+
+        .portrait-frame:hover img { filter: grayscale(0.5) contrast(1); }
+        
+        @media (max-width: 768px) {
+            .hero-split { height: 50vh; }
+            .hero-left { padding-right: 22% !important; } 
+            .portrait-frame { left: -85px; width: 170px; height: 220px; }
+            .mobile-text-shift { margin-left: 85px !important; }
+            .hero-split h1 { font-size: 1.2rem !important; }
+        }
+
+        /* Infinite Marquee Scroll */
+        .scroll-text-container {
+            overflow: hidden;
+            white-space: nowrap;
+            background: var(--black);
+            padding: 12px 0;
+            border-top: 1px solid rgba(197, 160, 89, 0.3);
+        }
+        .scroll-text {
+            display: inline-block;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--gold);
+            opacity: 0.8;
+            animation: move-text 20s linear infinite;
+        }
+        @keyframes move-text {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .prof-tag {
+            font-size: 8px;
+            letter-spacing: 0.5em;
+            text-transform: uppercase;
+            font-weight: 400;
+            margin-top: 8px;
+            display: block;
+            opacity: 0.7;
+        }
+
+        /* Portfolio Studio Gallery Section */
+        .studio-portfolio {
+            padding: 60px 0;
+            background: var(--dark-bg);
+            color: var(--light-text);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
+
+        .hero-title {
+            text-align: center;
+            margin-bottom: 60px;
+            border-bottom: 2px solid #fff; 
+            display: inline-block;
+            padding-bottom: 10px;
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .hero-title h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 900;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 20px; 
+        }
+
+        .art-item {
+            position: relative;
+            overflow: hidden;
+            border: 2px solid var(--border); 
+            transition: border-color 0.4s ease;
+            will-change: transform; /* Hardware optimization for ultra speed */
+        }
+
+        .art-item:hover { border-color: #fff; }
+        .img-wrapper { width: 100%; height: 600px; overflow: hidden; background: #000; }
+        
+        /* Brightness & contrast booster for stunning look */
+        .img-wrapper img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); 
+            image-rendering: -webkit-optimize-contrast; 
+            image-rendering: crisp-edges;
+            filter: brightness(1.05) contrast(1.02); /* Enhances details beautifully */
+        }
+        .art-item:hover img { transform: scale(1.05); }
+
+        @media (max-width: 1024px) {
+            .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-grid { grid-template-columns: repeat(1, 1fr); }
+            .img-wrapper { height: 450px; }
+            .hero-title h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Highly-Optimized Structured Rich Snippets JSON-LD for Local Search Domination -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Prathamesh Luxury Tattoo Studio",
+      "image": "pra.jpg",
+      "description": "Premium 3D Realism and Custom Portraits Ink Artist serving Mumbai, Thane, Bhandup, Mulund, Kalyan, Vasai-Virar, and Mira Road.",
+      "telephone": "+919999999999",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mumbai",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {"@type": "AdministrativeArea", "name": "Mumbai"},
+        {"@type": "AdministrativeArea", "name": "Thane"},
+        {"@type": "AdministrativeArea", "name": "Bhandup"},
+        {"@type": "AdministrativeArea", "name": "Mulund"},
+        {"@type": "AdministrativeArea", "name": "Kalyan"},
+        {"@type": "AdministrativeArea", "name": "Vasai"},
+        {"@type": "AdministrativeArea", "name": "Virar"},
+        {"@type": "AdministrativeArea", "name": "Mira Road"}
+      ],
+      "priceRange": "$$$"
+    }
+    </script>
+
+    <!-- Premium Navigation Bar -->
+    <header class="bg-white sticky top-0 z-50 royal-border shadow-sm">
+        <nav class="container flex items-center justify-between py-3 px-6 md:px-12" aria-label="Main Navigation">
+            
+            <!-- LEFT SIDE: LOGO -->
+            <div class="flex items-center cursor-pointer">
+                <a href="">
+                    <!-- Speed Engine Optimization: fetchpriority="high" to bypass first paint latency -->
+                    <img src='pr.jpg'
+                     alt="Khsljevd Logo" class="h-10 w-auto object-contain md:h-12" fetchpriority="high">
+                </a>
+            </div>
+
+            <!-- RIGHT SIDE: Navigation Items -->
+            <div class="flex items-center space-x-4 md:space-x-8">
+                
+                <!-- 1. LOCATE US -->
+                <a href="#location-section" class="hidden md:flex items-center space-x-2 border border-black px-6 py-2.5 rounded-full text-[11px] font-bold uppercase tracking-[0.15em] hover:bg-black hover:text-white transition-all duration-300 gold-glow">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span>Locate Us</span>
+                </a>
+
+                <!-- 2. WHATSAPP -->
+                <a href="https://wa.me/919999999999?text=Hello! I'm interested in your services." target="_blank" rel="noopener noreferrer" class="p-2 hover:scale-110 transition-transform duration-200" aria-label="Chat on WhatsApp">
+                    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp Icon" class="w-6 h-6 md:w-7 md:h-7" loading="lazy" decoding="async">
+                </a>
+
+                <!-- 3. CALLING -->
+                <a href="tel:+919999999999" class="p-2 hover:scale-110 transition-transform duration-200" aria-label="Call Us">
+                    <img src="https://cdn-icons-png.flaticon.com/512/483/483947.png" alt="Phone Icon" class="w-5 h-5 md:w-6 md:h-6" loading="lazy" decoding="async">
+                </a>
+
+                <!-- 4. MENU ICON -->
+                <button onclick="toggleMenu()" class="p-2 flex flex-col justify-center space-y-1.5 group outline-none" aria-label="Open Menu">
+                    <span class="block w-6 h-0.5 bg-black transition-all group-hover:w-8"></span>
+                    <span class="block w-8 h-0.5 bg-black"></span>
+                    <span class="block w-5 h-0.5 bg-black transition-all group-hover:w-8"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Split Section -->
+    <section class="hero-split" itemscope itemtype="https://schema.org/Person">
+        <div class="hero-left">
+            <div class="reveal text-right">
+                <h1 class="royal-font text-4xl md:text-6xl font-bold text-black text-3d" itemprop="additionalName">YO</h1>
+                <span class="prof-tag text-zinc-500">Creative Visionary</span>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="portrait-frame reveal hover-rotate">
+                <!-- Fetch priority set to high to instantly fulfill LCP metrics -->
+                <img src="yo.webp" alt="Prathamesh - Realism Tattoo Master in Mumbai &amp; Thane" itemprop="image" fetchpriority="high">
+            </div>
+
+            <div class="reveal ml-10 md:ml-32 mobile-text-shift">
+                <h1 class="royal-font text-4xl md:text-6xl font-bold text-zinc-100 text-3d" itemprop="givenName">GESH</h1>
+                
+                <div class="mt-2 flex items-center gap-2">
+                    <span class="h-[1px] w-4 bg-amber-500/50" aria-hidden="true"></span>
+                    <p class="text-[8px] md:text-[10px] uppercase tracking-[0.4em] text-amber-500 font-bold italic" itemprop="jobTitle">Ink Artist</p>
+                </div>
+                
+                <p class="text-[6px] md:text-[8px] uppercase tracking-[0.2em] text-zinc-500 mt-2">MUMBAI • SINCE 2026</p>
+                <span class="hidden" itemprop="worksFor">Prathamesh Tattoo Studio India</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infinite Scroll Strip -->
+    <div class="scroll-text-container" aria-hidden="true">
+        <div class="scroll-text royal-font">
+            REALISM • PORTRAITS • 3D ART • CUSTOM INK • MINIMALISM •&nbsp;
+        </div>
+        <div class="scroll-text royal-font">
+            REALISM • PORTRAITS • 3D ART • CUSTOM INK • MINIMALISM •&nbsp;
+        </div>
+    </div>
+
+    <!-- Portfolio Section with Clean Image-Only Grid Architecture -->
+    <section class="studio-portfolio">
+        <div class="container">
+            
+            <div class="hero-title">
+                <h1>MY PORTFOLIO</h1>
+            </div>
+
+            <div class="portfolio-grid">
+                
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y6.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y4.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+        
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y2.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y8.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y7.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+              
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y1.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y3.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y11.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y9.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+
+                
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y10.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y5.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+                
+                <div class="art-item" itemscope itemtype="https://schema.org/CreativeWork">
+                    <div class="img-wrapper">
+                        <img src="y2.webp"  loading="lazy" decoding="async" itemprop="image">
+                    </div>
+                </div>
+
+
+
+          </div>
+    </section>
+
+    <script>
+        // 3D Rotation Interaction Effect
+        document.addEventListener('mousemove', (e) => {
+            const frames = document.querySelectorAll('.hover-rotate');
+            const x = (window.innerWidth / 2 - e.pageX) / 45;
+            const y = (window.innerHeight / 2 - e.pageY) / 45;
+            frames.forEach(f => {
+                f.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+            });
+        });
+
+        // Scroll Reveal Layout Animations
+        ScrollReveal().reveal('.reveal', {
+            distance: '30px',
+            duration: 1200,
+            interval: 150,
+            origin: 'bottom',
+            easing: 'ease-out'
+        });
+
+        function toggleMenu() {
+            const menu = document.getElementById('side-menu');
+            if(menu) menu.classList.toggle('menu-open');
+        }
+    </script>
+
+<section class="relative bg-[#161616] text-[#ffffff] py-20 px-6 md:px-12 lg:px-24 font-sans border-b border-zinc-800 shadow-2xl overflow-hidden">
+    
+    <!-- Premium Geometric 3D Subtle Lines Background -->
+    <div class="absolute inset-0 opacity-[0.02] pointer-events-none bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-[#e2e8f0]/5 to-transparent rounded-full pointer-events-none filter blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-stretch gap-16 lg:gap-24 relative z-10">
+        
+        <!-- Left Column: Image and Manifest (Same to Same Layout) -->
+        <div class="w-full lg:w-[38%] flex flex-col justify-between gap-12 lg:sticky lg:top-12">
+            
+            <!-- Ultra-Premium Clean 'Royal Diamond' 3D Frame (No Text Inside Image) -->
+            <div class="relative w-full max-w-[350px] mx-auto lg:mx-0 group">
+                <!-- 3D Layered Backdrop Shadow -->
+                <div class="absolute inset-0 rounded-2xl bg-gradient-to-tr from-[#c5a059]/20 to-[#e2e8f0]/20 translate-x-2 translate-y-2 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform duration-500 pointer-events-none"></div>
+                
+                <!-- Clean Image Container with Silver Metallic Edge -->
+                <div class="relative p-1.5 bg-gradient-to-b from-[#e2e8f0] via-[#52525b] to-[#111111] shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9)] rounded-2xl overflow-hidden z-10 transition-all duration-500 group-hover:shadow-[0_30px_70px_-10px_rgba(197,160,89,0.15)]">
+                    <div class="relative aspect-[3/4.2] w-full rounded-xl overflow-hidden bg-zinc-900">
+                        <img src="karan.webp" alt="Yogesh Mahale - Professional Tattoo Artist" class="w-full h-full object-cover grayscale opacity-95 contrast-125 brightness-100 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist Manifest: Clean and Explicit Tattoo Direction -->
+            <div class="w-full max-w-[350px] mx-auto lg:mx-0 space-y-8 pl-1">
+                <div class="space-y-1">
+                    <div class="text-[11px] uppercase tracking-[0.4em] text-[#e2e8f0] font-bold">Artist Manifest</div>
+                    <div class="h-[1px] w-16 bg-gradient-to-r from-[#e2e8f0] to-transparent mt-2"></div>
+                </div>
+                
+                <div class="border-l border-zinc-800 pl-6 space-y-8">
+                    <!-- Style 01 -->
+                    <div class="relative group/item cursor-default">
+                        <div class="absolute -left-[29px] top-1 w-2.5 h-2.5 rounded-full bg-[#3f3f46] border-2 border-[#161616] group-hover/item:bg-[#ffffff] group-hover/item:scale-125 group-hover/item:shadow-[0_0_10px_#ffffff] transition-all duration-300"></div>
+                        <h4 class="text-xs uppercase tracking-[0.2em] text-[#e2e8f0] font-bold group-hover/item:text-[#c5a059] transition-colors duration-300">I. High-Detail Execution</h4>
+                        <p class="text-[13px] text-zinc-300 font-normal mt-1.5 leading-relaxed shadow-sm">Applying a keen eye for absolute detail and deep technical knowledge to lock precision into every single layer of the ink.</p>
+                    </div>
+
+                    <!-- Style 02 -->
+                    <div class="relative group/item cursor-default">
+                        <div class="absolute -left-[29px] top-1 w-2.5 h-2.5 rounded-full bg-[#3f3f46] border-2 border-[#161616] group-hover/item:bg-[#ffffff] group-hover/item:scale-125 group-hover/item:shadow-[0_0_10px_#ffffff] transition-all duration-300"></div>
+                        <h4 class="text-xs uppercase tracking-[0.2em] text-[#e2e8f0] font-bold group-hover/item:text-[#c5a059] transition-colors duration-300">II. Bespoke Adaptability</h4>
+                        <p class="text-[13px] text-zinc-300 font-normal mt-1.5 leading-relaxed shadow-sm">Crafting unique, hyper-personalized body art concepts that seamlessly align with each individual's style and structural anatomy.</p>
+                    </div>
+
+                    <!-- Style 03 -->
+                    <div class="relative group/item cursor-default">
+                        <div class="absolute -left-[29px] top-1 w-2.5 h-2.5 rounded-full bg-[#3f3f46] border-2 border-[#161616] group-hover/item:bg-[#ffffff] group-hover/item:scale-125 group-hover/item:shadow-[0_0_10px_#ffffff] transition-all duration-300"></div>
+                        <h4 class="text-xs uppercase tracking-[0.2em] text-[#e2e8f0] font-bold group-hover/item:text-[#c5a059] transition-colors duration-300">III. Premium Experience Focus</h4>
+                        <p class="text-[13px] text-zinc-300 font-normal mt-1.5 leading-relaxed shadow-sm">Combining professional regional mastery with a studio environment to deliver an unforgettable, high-end design journey.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right Column: Main Title (Same to Same) and Custom Profile Content -->
+        <div class="w-full lg:w-[62%] flex flex-col justify-center space-y-12">
+                
+            <!-- Main Name and Title: (Same to Same Royal Silver Steel & Gold Hover Effect) -->
+            <div class="space-y-3 group cursor-default">
+                <h2 class="text-5xl md:text-7xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffffff] via-[#e2e8f0] to-[#a1a1aa] tracking-tight group-hover:from-[#ffffff] group-hover:to-[#c5a059] transition-all duration-750" style="filter: drop-shadow(0px 4px 8px rgba(0,0,0,0.5));">
+                    Yogesh <span class="italic font-light text-zinc-300 group-hover:text-zinc-100">Mahale</span>
+                </h2>
+                <div class="flex items-center gap-3">
+                    <div class="h-[1px] w-8 bg-[#c5a059]"></div>
+                    <p class="text-xs uppercase tracking-[0.4em] text-[#e2e8f0] font-semibold">The Visual Translator of Ink</p>
+                </div>
+            </div>
+
+            <!-- Profile Info: High Contrast and Extremely Clear Paragraph Structure -->
+            <div class="space-y-8 text-[#ffffff] text-base md:text-lg leading-[1.9] font-normal tracking-wide border-t border-zinc-800 pt-10">
+                <p class="drop-shadow-sm">
+                    I'm <span class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffffff] to-[#e2e8f0] border-b-2 border-[#c5a059] pb-0.5">Yogesh Mahale</span>, a tattoo artist based in Palghar. My journey in the tattoo industry reflects my dedication to creating unique and personalized body art. I received my tattoo education from our local school, where I learned the art inside out. Known for my keen eye for detail and deep understanding of tattoo techniques, I've become one of the top artists in the region.
+                </p>
+                
+                <p class="drop-shadow-sm">
+                    Working at <span class="font-bold text-[#111111] bg-[#ffffff] px-2.5 py-0.5 rounded shadow-[4px_4px_0px_rgba(197,160,89,1)] tracking-normal">Mumbai Tattoo Studio</span>, I continue to impress clients with my talent and creativity. I take pride in crafting designs that perfectly match each client's style and personality, ensuring they have an unforgettable experience.
+                </p>
+                
+                <!-- Premium Dark Quote Box with Updated Text -->
+                <div class="bg-[#0f0f0f] p-8 rounded-2xl border-2 border-zinc-800 relative overflow-hidden shadow-[5px_5px_0px_0px_rgba(226,232,240,0.1)] group/quote hover:border-zinc-700 transition-colors duration-300">
+                    <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-[#c5a059] to-[#e2e8f0]"></div>
+                    <p class="text-sm md:text-base text-[#ffffff] font-medium italic font-serif leading-relaxed pl-4 relative z-10 tracking-wide">
+                        "Every tattoo project reflects a serious dedication to creating highly unique, completely custom body art that completely matches each client's style and raw personality."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Data Panel System: (Same to Same Steel Panels) -->
+            <div class="grid grid-cols-3 gap-4 md:gap-6 pt-10 border-t border-zinc-800 w-full">
+                <div class="bg-[#111111] p-4 rounded-xl border border-zinc-800 text-center transform hover:-translate-y-1 transition-transform duration-300 shadow-md">
+                    <div class="text-[9px] md:text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-bold mb-1">Standard</div>
+                    <div class="text-xs md:text-base font-serif font-bold text-[#ffffff] tracking-wide">Clinical Precision</div>
+                </div>
+                <div class="bg-[#111111] p-4 rounded-xl border border-zinc-800 text-center transform hover:-translate-y-1 transition-transform duration-300 shadow-md">
+                    <div class="text-[9px] md:text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-bold mb-1">Composition</div>
+                    <div class="text-xs md:text-base font-serif font-bold text-[#ffffff] tracking-wide">100% Custom</div>
+                </div>
+                <div class="bg-[#111111] p-4 rounded-xl border border-zinc-800 text-center transform hover:-translate-y-1 transition-transform duration-300 shadow-md">
+                    <div class="text-[9px] md:text-[10px] uppercase tracking-[0.2em] text-zinc-400 font-bold mb-1">Focus</div>
+                    <div class="text-xs md:text-base font-serif font-bold text-[#ffffff] tracking-wide">High-Fidelity</div>
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+</section>
+<!-- START: PREMIUM ROYAL SILVER & BLACK TATTOO PARLOR FOOTER -->
+<footer class="premium-tattoo-footer">
+    <style>
+        :root {
+            --bg-deep-black: #050505;
+            --bg-card-dark: #121212;
+            --royal-silver: #ffffff; 
+            --muted-silver: #e0e0e0; 
+            --border-silver: #333333;
+            --pure-white: #ffffff;
+        }
+
+        .premium-tattoo-footer {
+            background-color: var(--bg-deep-black);
+            color: var(--muted-silver);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            padding: 90px 40px 50px 40px;
+            border-top: 4px solid var(--royal-silver);
+            width: 100%;
+            box-sizing: border-box;
+            letter-spacing: 0.5px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        .footer-main-container {
+            width: 100%;
+            max-width: 1350px; 
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 140px; 
+            box-sizing: border-box;
+        }
+
+        /* Clean Column Layout */
+        .footer-premium-col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 32px; 
+            box-sizing: border-box;
+        }
+
+        
+        .left-info-column {
+            flex: 1.3;
+            gap: 32px;
+            padding-left: 0;
+        }
+
+        .right-info-column {
+            flex: 1.1;
+            align-items: flex-end;
+            text-align: right;
+            padding-right: 0;
+        }
+
+        .column-header {
+            font-size: 1.15rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin: 0;
+            color: var(--pure-white);
+            border-bottom: 1px solid var(--border-silver);
+            padding-bottom: 12px;
+            width: 100%;
+        }
+
+        .info-block-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--muted-silver);
+            margin: 0;
+            font-weight: 500;
+        }
+
+       
+        .premium-map-container {
+            width: 100%;
+            height: 320px; 
+            border: 2px solid var(--border-silver);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            margin-top: 15px;
+            border-radius: 0px; 
+            background: var(--bg-card-dark);
+        }
+        
+        .premium-map-container:hover {
+            border-color: var(--pure-white);
+        }
+        
+        .premium-map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Center Brand Identity */
+        .center-identity {
+            align-items: flex-start;
+            flex: 0.9;
+            padding: 0 5px;
+        }
+
+        .main-brand-logo {
+            font-size: 2.4rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            margin: 0 0 32px 0; 
+            line-height: 1.1;
+            color: var(--pure-white);
+            text-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+
+        /* Premium Links Group */
+        .premium-link-group {
+            display: flex;
+            flex-direction: column;
+            gap: 16px; 
+            width: 100%;
+        }
+
+        .premium-action-trigger {
+            font-size: 1.05rem;
+            color: var(--muted-silver);
+            text-decoration: none;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            width: fit-content;
+            padding: 4px 0;
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+        .premium-action-trigger:hover {
+            color: var(--pure-white);
+            transform: translateX(8px);
+        }
+
+        .buttons-row-layout {
+            display: flex;
+            gap: 20px; 
+            width: 100%;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .luxury-custom-btn {
+            flex: 1;
+            min-width: 160px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--pure-white);
+            background: transparent;
+            color: var(--pure-white);
+            padding: 15px 22px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            text-decoration: none;
+            box-sizing: border-box;
+            transition: all 0.2s ease-in-out;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .luxury-custom-btn:hover {
+            background-color: var(--pure-white);
+            color: var(--bg-deep-black);
+        }
+
+        .quick-action-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px; 
+            width: 100%;
+            align-items: flex-end;
+        }
+
+        .quick-action-btn {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            background: #121212;
+            border: 1px solid var(--border-silver);
+            color: var(--muted-silver);
+            padding: 14px 20px;
+            font-size: 1rem;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .quick-action-btn:hover {
+            background: #1a1a1a;
+            color: var(--pure-white);
+            border-color: var(--pure-white);
+            transform: translateX(-6px);
+        }
+
+        
+        .footer-copyright-division {
+            max-width: 1350px;
+            margin: 80px auto 0 auto;
+            padding-top: 40px;
+            border-top: 1px solid var(--border-silver);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1rem;
+            color: var(--muted-silver);
+            letter-spacing: 1px;
+        }
+
+        .copyright-text-bold {
+            font-weight: 600;
+            color: var(--pure-white);
+        }
+
+        .social-icons-group {
+            display: flex;
+            gap: 20px; 
+            align-items: center;
+        }
+
+        .social-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--border-silver);
+            border-radius: 50%;
+            color: var(--pure-white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            background: #121212;
+        }
+
+        .social-btn:hover {
+            background: var(--pure-white);
+            color: var(--bg-deep-black);
+            transform: translateY(-4px);
+            border-color: var(--pure-white);
+        }
+
+        .social-btn svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        /* Responsive Configuration */
+        @media (max-width: 992px) {
+            .footer-main-container {
+                flex-direction: column;
+                gap: 55px;
+            }
+            .center-identity {
+                padding: 0;
+            }
+            .right-info-column {
+                align-items: flex-start;
+                text-align: left;
+            }
+            .buttons-row-layout {
+                justify-content: flex-start;
+            }
+            .quick-action-list {
+                align-items: flex-start;
+            }
+            .quick-action-btn {
+                justify-content: flex-start;
+            }
+            .quick-action-btn:hover {
+                transform: translateX(6px);
+            }
+            .premium-tattoo-footer {
+                padding: 60px 20px 40px 20px;
+            }
+            .buttons-row-layout {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .footer-copyright-division {
+                flex-direction: column;
+                gap: 25px;
+                text-align: center;
+                margin-top: 60px;
+            }
+            .premium-map-container {
+                height: 280px; 
+            }
+        }
+    </style>
+
+    <div class="footer-main-container">
+        
+        <!-- LEFT COLUMN: NEW LOCATION, NEW TIMINGS & UPDATED MAP -->
+        <div class="footer-premium-col left-info-column">
+            <h3 class="column-header">Studio Location</h3>
+            <p class="info-block-text">
+                Shop no 12, B wing, Jalaram Ashish Society,<br>
+                Devi Dayal Rd, Chandraprabha Chs,<br>
+                Mulund, Mulund West, Mumbai, Maharashtra 400080
+            </p>
+            
+            <h3 class="column-header">Studio Timings</h3>
+            <p class="info-block-text">
+                All Days: 11:00 AM - 09:30 PM
+            </p>
+            
+            <!-- NEW GOOGLE MAP FOR MULUND WEST -->
+            <div class="premium-map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.4416393430634!2d72.9463273!3d19.1758652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b8fa3b555555%3A0x280be36c6bc5f67a!2sMulund%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1716491000000!5m2!1sen!2sin" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+
+        <!-- CENTER COLUMN: SHIV TATTOO & MAIN NAVIGATION LINKS -->
+        <div class="footer-premium-col center-identity">
+            <h2 class="main-brand-logo">Tattoo Categories</h2>
+            <div class="premium-link-group">
+                <a href="shiva.html" class="premium-action-trigger">Lord Shiva Tattoos</a>
+                <a href="geometric.html" class="premium-action-trigger">Geometric Tattoos</a>
+                <a href="animal.html" class="premium-action-trigger">Animal Tattoos</a>
+                <a href="color.html" class="premium-action-trigger">Color Tattoos</a>
+                <a href="portal.html" class="premium-action-trigger">Portrait Tattoos</a>
+                <a href="small.html" class="premium-action-trigger">Small Tattoos</a>
+                <a href="travel.html" class="premium-action-trigger">Girls Tattoos</a>
+                
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: PREMIUM GUIDES & QUICK ACTION BUTTONS -->
+        <div class="footer-premium-col right-info-column">
+            <h3 class="column-header">Premium Guides</h3>
+            <div class="buttons-row-layout">
+                <a href="care.html" class="luxury-custom-btn">Tattoo Aftercare</a>
+                <a href="paisa.html" class="luxury-custom-btn">Tattoo Pricing</a>
+            </div>
+
+            <h3 class="column-header">Quick Actions</h3>
+            <div class="quick-action-list">
+                <a href="priva.html" class="quick-action-btn">→ Privacy Policy </a>
+                <a href="terms.html" class="quick-action-btn">→ Terms & Conditions </a>
+                <a href="join.html" class="quick-action-btn">→ Join Our Team </a>
+                <a href="review.html" class="quick-action-btn">→ Client Testimonials</a>
+                
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM BAR: COPYRIGHT & SOCIAL MEDIA ICONS -->
+    <div class="footer-copyright-division">
+        <div class="copyright-text-bold">&copy; 2026 Kalavishwa </div>
+        
+        <div class="social-icons-group">
+            <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram" loading="lazy">
+                <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204 0.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook" loading="lazy">
+                <svg viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="social-btn" aria-label="Twitter" loading="lazy">
+                <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+        </div>
+    </div>
+</footer>
+<!-- END: PREMIUM ROYAL SILVER & BLACK TATTOO PARLOR FOOTER -->
+</body>
+</html>
